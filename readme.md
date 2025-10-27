@@ -1,0 +1,1 @@
+secret password to admin portal ibarealestate2025 as password and ibarealestate2023@gmail.com
